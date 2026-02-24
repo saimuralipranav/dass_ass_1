@@ -1,0 +1,55 @@
+# DEPLOYMENT INFORMATION
+
+## Frontend URL
+https://felicity-frontend.vercel.app
+
+## Backend API URL
+https://felicity-backend.onrender.com
+
+## Database
+MongoDB Atlas Cloud Database
+
+---
+
+## Deployment Steps Completed:
+
+### Backend (Render)
+1. Connected GitHub repository
+2. Set build command: npm install
+3. Set start command: node server.js
+4. Configured all environment variables from .env
+5. Deployed successfully
+
+### Frontend (Vercel)
+1. Connected GitHub repository
+2. Set build command: npm run build
+3. Set output directory: build
+4. Set environment variable: REACT_APP_API_URL=https://felicity-backend.onrender.com/api
+5. Deployed successfully
+
+### Database (MongoDB Atlas)
+1. Created cluster
+2. Created database user
+3. Whitelisted all IPs (0.0.0.0/0)
+4. Updated MONGODB_URI in backend environment variables
+
+---
+
+## Admin Login Credentials:
+Email: admin@felicity.com
+Password: Admin@123456
+
+---
+
+## Notes:
+- Backend may take 30-60 seconds to wake up (free tier)
+- Frontend is instant (Vercel CDN)
+- All API endpoints are fully functional
+- Email notifications configured and working
+
+---
+
+## For Local Development:
+Frontend: http://localhost:3000
+Backend: http://localhost:5000
+MongoDB: mongodb://localhost:27017/felicity (or Atlas connection string)
